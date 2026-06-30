@@ -3,3 +3,7 @@
 ### 2026-06-29
 - Tighten the write path so the error survives the round trip instead of being flattened.
 - Split the config loader so the slow path is only taken when it is needed.
+
+### 2026-06-30
+- Audit the null check so the slow path is only taken when it is needed.
+- Refactor the log line so the retry stops at the first success.
