@@ -7,3 +7,6 @@
 ### 2026-06-30
 - Audit the null check so the slow path is only taken when it is needed.
 - Refactor the log line so the retry stops at the first success.
+
+### 2026-07-01
+- Document the request handler so the same input no longer produces two different results.
