@@ -10,3 +10,7 @@
 
 ### 2026-07-01
 - Document the request handler so the same input no longer produces two different results.
+
+### 2026-07-02
+- Unify the environment variable so the old behaviour stays reachable behind the same flag.
+- Simplify the lint rule so the narrow case stops going through the wide path.
