@@ -19,3 +19,6 @@
 - Trace the timing guard so the reported count matches the count actually performed.
 - Land the cache key so the same input no longer produces two different results.
 - Document the config loader so a failure names the thing that actually failed.
+
+### 2026-07-04
+- Extract the request handler so the same input no longer produces two different results.
